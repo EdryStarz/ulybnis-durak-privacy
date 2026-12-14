@@ -1,0 +1,35 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Конфиденциальность — Income Tracker</title><style>body{font:18px/1.65 system-ui;max-width:760px;margin:48px auto;padding:0 24px;background:#f5f5f3;color:#111}h1{font-size:26px}h2{font-size:20px;margin-top:2em}a{color:#c2410c}</style>
+<h1>Политика конфиденциальности Income Tracker («Мои финансы»)</h1>
+<p>Дата: 14 декабря 2026 года. Разработчик: Soft Riot. Контакт: <a href="mailto:edrystarz@gmail.com">edrystarz@gmail.com</a>. Пакет: com.softriot.incometracker.</p>
+
+<h2>Что хранится и где</h2>
+<p>Приложение работает без регистрации. Счета, операции, активы, категории, цели, курсы валют и настройки сохраняются в локальной базе на устройстве. Сервера разработчика для приёма этих данных нет. Рекламные и аналитические SDK не используются. Автоматическое резервное копирование средствами Android отключено.</p>
+
+<h2>Доступ к уведомлениям</h2>
+<p>Если пользователь сам включит доступ к уведомлениям, приложение читает уведомления банков и кошельков, чтобы распознать сумму, валюту, источник и направление операции. Распознанная операция сохраняется на устройстве. Полный текст уведомлений не сохраняется, не записывается в журнал и никуда не передаётся. Доступ отключается в настройках Android в любой момент.</p>
+
+<h2>Сетевые запросы</h2>
+<ul>
+<li><b>Курсы валют.</b> Приложение запрашивает курсы у ExchangeRate-API и CoinGecko. Передаются только коды валют и токенов; суммы, счета и операции не передаются. Эти сервисы видят IP-адрес устройства, как при любом интернет-запросе.</li>
+<li><b>KuCoin (по желанию).</b> Если пользователь введёт API-ключ KuCoin, приложение напрямую обращается к KuCoin, чтобы получить историю пополнений. Ключ хранится в зашифрованном виде с помощью Android Keystore и отправляется только в KuCoin. Рекомендуется ключ только с правом General.</li>
+<li><b>Ethereum-адрес (по желанию).</b> Если пользователь укажет публичный адрес и ключ Etherscan, приложение запрашивает у Etherscan входящие переводы на этот адрес. Сид-фраза и приватные ключи не запрашиваются.</li>
+</ul>
+<p>Обработку данных этими сервисами определяют их собственные политики. Разработчик не получает эти данные.</p>
+
+<h2>Экспорт и сводка для ИИ-ассистента</h2>
+<p>Экспорт CSV/JSON и автообновляемая сводка записываются только в файл, который пользователь сам выбрал в системном окне Android. Если это облачное хранилище (например, Google Диск), файл обрабатывается по правилам этого сервиса. В сводку не включаются номера карт, комментарии, технические идентификаторы и тексты уведомлений. Приложение не отправляет файлы разработчику.</p>
+
+<h2>Удаление данных</h2>
+<p>Операции и счета удаляются в самом приложении. Все данные удаляются очисткой хранилища приложения в настройках Android или удалением приложения. Экспортированные файлы удаляются отдельно там, где они сохранены. Ключи KuCoin и Etherscan можно удалить в настройках приложения.</p>
+
+<h2>Прочее</h2>
+<p>Приложение не является банком, брокером или кошельком, не проводит платежи и не даёт финансовых советов. Приложение не предназначено для детей. Вопросы по этой политике: <a href="mailto:edrystarz@gmail.com">edrystarz@gmail.com</a>.</p>
+
+<hr>
+<h1>Privacy policy — Income Tracker</h1>
+<p>Date: 14 December 2026. Developer: Soft Riot. Contact: edrystarz@gmail.com.</p>
+<p>The app has no account and no developer server. Accounts, transactions, assets, goals, rates and settings are stored only in a local database on the device. No ads or analytics SDKs. Android auto-backup is disabled.</p>
+<p>If you enable notification access, the app reads bank and wallet notifications to recognise amount, currency, source and direction. Only the recognised transaction is stored on the device; full notification text is never stored, logged or sent anywhere.</p>
+<p>Network: exchange rates are requested from ExchangeRate-API and CoinGecko with currency codes only. Optionally, with your KuCoin API key (stored encrypted with Android Keystore) the app contacts KuCoin directly for deposit history, and with a public Ethereum address and Etherscan key it asks Etherscan for incoming transfers. No seed phrases or private keys are requested. The developer receives none of this data.</p>
+<p>Exports and the optional AI-assistant summary are written only to a file you choose; card numbers, comments and notification texts are excluded. Delete data in the app, by clearing app storage, or by uninstalling. The app is not a bank, broker or wallet and is not intended for children.</p>
+</html>
